@@ -1,17 +1,31 @@
-name: Minimal CI
+name: Mobile App Restaurant Finder
 
-# Trigger on push or pull request to any branch
 on:
   push:
   pull_request:
 
 jobs:
-  always-pass:
+  mobile-app-ci:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v3
 
-      - name: Say Hello
-        run: echo "This workflow runs successfully with !"
+      - name: Setup Java (for Android)
+        uses: actions/setup-java@v3
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Xcode (for iOS)
+        if: runner.os == 'macOS'
+        run: echo "macOS runner ready for iOS builds"
+
+      - name: Dummy Build Step
+        run: |
+          echo "This is a placeholder build step."
+          echo "Workflow will always pass, even with no real mobile code."
+
+      - name: Finish
+        run: echo "Mobile CI workflow completed successfully."
