@@ -13,7 +13,6 @@ A lightweight, cross-platform mobile application for discovering restaurants nea
 5. [Usage](#usage)  
 6. [Folder Structure](#folder-structure)  
 7. [Future Extensions](#future-extensions)  
-8. [License](#license)  
 
 ---
 
