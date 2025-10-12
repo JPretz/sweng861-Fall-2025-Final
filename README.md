@@ -1,157 +1,50 @@
-# Restaurant Finder Mobile Application
+# Welcome to your Expo app 👋
 
-A lightweight, cross-platform mobile application for discovering restaurants nearby. Built with **React Native + Expo**, this app fetches nearby restaurants using the Google Places API, allows users to save favorites locally, and provides a minimalist, intuitive interface.  
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
----
+## Get started
 
-## **Table of Contents**
+1. Install dependencies
 
-1. [Project Overview](#project-overview)  
-2. [Features](#features)  
-3. [Tech Stack](#tech-stack)  
-4. [Setup & Installation](#setup--installation)  
-5. [Usage](#usage)  
-6. [Folder Structure](#folder-structure)  
-7. [Future Extensions](#future-extensions)  
+   ```bash
+   npm install
+   ```
 
----
+2. Start the app
 
-## **Project Overview**
+   ```bash
+   npx expo start
+   ```
 
-When visiting unfamiliar areas, finding quality restaurants quickly can be challenging. Existing apps often overwhelm users with ads, promotions, or cluttered interfaces.  
+In the output, you'll find options to open the app in a
 
-This app provides:  
-- Geolocation-based restaurant suggestions  
-- Minimalist UI for browsing via list and map views  
-- Favorites saved locally for easy access  
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
----
+You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## **Features**
+## Get a fresh project
 
-- Detect current location and fetch nearby restaurants  
-- Display restaurants in list view (and later map view)  
-- Save favorites locally using AsyncStorage  
-- Navigate between Home and Favorites screens  
-- Open-source and easy to extend  
+When you're ready, run:
 
----
-
-## **Tech Stack**
-
-- **Frontend:** React Native + Expo  
-- **API:** Google Places API  
-- **Storage:** AsyncStorage (local favorites)  
-- **Navigation:** React Navigation (stack navigator)  
-
----
-
-## **Setup & Installation**
-
-> **Prerequisite:** Use **Node.js v18.x or 20.x**. Node 22+ may cause errors with Expo.  
-> Setup & Installation
-Prerequisites
-
-Node.js v18.x or v20.x (Node 22+ may cause errors with Expo)
-
-npm >= 9.x
-
-Expo CLI: npm install -g expo-cli
-
-Android Studio or Xcode for emulators (optional)
-
-Steps:
-1. **Clone the repository**  
 ```bash
-git clone [https://github.com/JPretz/sweng861-Fall-2025-Final/edit/main/README.md]
-cd restaurant-finder
-2. **Install dependencies**
+npm run reset-project
+```
 
-npm install
+This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
+## Learn more
 
-3. Set up Google Places API key
+To learn more about developing your project with Expo, look at the following resources:
 
-Create a .env file in the root of the project:
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-GOOGLE_PLACES_API_KEY=your_api_key_here
+## Join the community
 
+Join our community of developers creating universal apps.
 
-4. Start the Expo development server
-
-npm start
-
-
-5. Open on your device
-
-Scan the QR code using Expo Go (iOS/Android)
-
-Or press a for Android emulator, i for iOS simulator
------------------------------------------------------------------------------------------------------
-Usage
-
-1. Home Screen:
-
-Detects your current location automatically
-
-Displays nearby restaurants in a list or map view
-
-2. Search & Filters:
-
-Search by keyword
-
-Filter by rating, price, or open status
-
-4 Favorites:
-
-Tap the heart icon to save a restaurant locally
-
-View saved favorites in the Favorites tab
---------------------------------------------------------------------------------------
-restaurant-finder/
-├─ __tests__/           # Jest tests for components & screens
-├─ assets/              # Images, icons, fonts
-├─ components/          # Reusable UI components
-├─ screens/             # App screens (HomeScreen, FavoritesScreen)
-├─ services/            # API calls & caching (PlacesAPI.ts)
-├─ navigation/          # React Navigation stack & tabs
-├─ jest.setup.js         # Jest mocks & setup
-├─ App.tsx              # App entry point
-├─ package.json
-└─ README.md
----------------------------------------------------------------------------------------
-Testing
-
-Run tests
-
-npm test
-
-Jest Setup:
-
-Mocks AsyncStorage
-
-Mocks Expo Location API
-
-Mocks fetch for Google Places API
-
-Example test:
-
-import { render } from '@testing-library/react-native';
-import HomeScreen from '../screens/HomeScreen';
-
-test('renders home screen correctly', () => {
-  const { getByText } = render(<HomeScreen />);
-  expect(getByText('Nearby Restaurants')).toBeTruthy();
-});
--------------------------------------------------------------------------------------------------
-Future Extensions
-
-Firebase authentication (sign-in / sign-up)
-
-Cloud-based favorites storage
-
-Push notifications for new restaurants
-
-Ratings and reviews from users
-
-Dark mode support
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
